@@ -163,3 +163,8 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
+## Publication credits · Crediti editoriali
+
+Salvatore Megna, 2026. The cover illustration was generated with OpenAI’s image generation tool for this project. It is an illustration, independent of the empirical results. The figures use the study’s data. AI tools also assisted with the English edition and editorial review.
+
+Salvatore Megna, 2026. L’illustrazione di copertina è stata generata con lo strumento di OpenAI per questo progetto. I grafici derivano dai dati dello studio. Strumenti di intelligenza artificiale hanno assistito anche nella traduzione inglese e nella revisione editoriale.

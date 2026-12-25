@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" xml:lang="it" role="img" aria-labelledby="title desc">
+<title id="title">Il test 11 ha lo scarto più basso sul costo dei sinistri</title><desc id="desc">Scarti sul costo dei sinistri in ordine crescente, dal 0,20% del test 11 al 161,80% del test 33. Mediana 13,39%.</desc>
+<rect width="960" height="414" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+<text x="24" y="43" text-anchor="start" font-size="30" font-weight="700" fill="#172634">Il test 11 ha lo scarto più basso sul costo dei sinistri</text>
+<text x="24" y="78" text-anchor="start" font-size="20" font-weight="400" fill="#506374">Gradient Boosting con calibrazione globale  ·  Scarto percentuale assoluto in 50 test</text>
+<text x="79" y="348.0" text-anchor="end" font-size="18" font-weight="400" fill="#506374">0%</text>
+<path d="M92 342.0H936" stroke="#9cabb7"/>
+<text x="79" y="293.6" text-anchor="end" font-size="18" font-weight="400" fill="#506374">40%</text>
+<path d="M92 287.6H936" stroke="#d7e1ea"/>
+<text x="79" y="239.2" text-anchor="end" font-size="18" font-weight="400" fill="#506374">80%</text>
+<path d="M92 233.2H936" stroke="#d7e1ea"/>
+<text x="79" y="184.8" text-anchor="end" font-size="18" font-weight="400" fill="#506374">120%</text>
+<path d="M92 178.8H936" stroke="#d7e1ea"/>
+<text x="79" y="130.4" text-anchor="end" font-size="18" font-weight="400" fill="#506374">160%</text>
+<path d="M92 124.4H936" stroke="#d7e1ea"/>
+<path d="M110.0 342V341.732" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="110.0" cy="341.732" r="6" fill="#13549a"><title>Test 11 · 0,20%</title></circle>
+<path d="M126.5 342V340.819" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="126.5" cy="340.819" r="4" fill="#387bb6"><title>Test 36 · 0,87%</title></circle>
+<path d="M143.0 342V340.755" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="143.0" cy="340.755" r="4" fill="#387bb6"><title>Test 49 · 0,92%</title></circle>
+<path d="M159.5 342V340.729" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="159.5" cy="340.729" r="4" fill="#387bb6"><title>Test 1 · 0,93%</title></circle>
+<path d="M176.0 342V339.289" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="176.0" cy="339.289" r="4" fill="#387bb6"><title>Test 43 · 1,99%</title></circle>
+<path d="M192.5 342V339.279" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="192.5" cy="339.279" r="4" fill="#387bb6"><title>Test 35 · 2,00%</title></circle>
+<path d="M209.0 342V337.693" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="209.0" cy="337.693" r="4" fill="#387bb6"><title>Test 22 · 3,17%</title></circle>
+<path d="M225.5 342V334.381" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="225.5" cy="334.381" r="4" fill="#387bb6"><title>Test 47 · 5,60%</title></circle>
+<path d="M242.0 342V333.808" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="242.0" cy="333.808" r="4" fill="#387bb6"><title>Test 45 · 6,02%</title></circle>
+<path d="M258.5 342V333.512" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="258.5" cy="333.512" r="4" fill="#387bb6"><title>Test 19 · 6,24%</title></circle>
+<path d="M275.0 342V332.75" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="275.0" cy="332.75" r="4" fill="#387bb6"><title>Test 2 · 6,80%</title></circle>
+<path d="M291.5 342V332.35" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="291.5" cy="332.35" r="4" fill="#387bb6"><title>Test 3 · 7,10%</title></circle>
+<path d="M308.0 342V331.003" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="308.0" cy="331.003" r="4" fill="#387bb6"><title>Test 40 · 8,09%</title></circle>
+<path d="M324.5 342V330.932" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="324.5" cy="330.932" r="4" fill="#387bb6"><title>Test 8 · 8,14%</title></circle>
+<path d="M341.0 342V330.595" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="341.0" cy="330.595" r="4" fill="#387bb6"><title>Test 14 · 8,39%</title></circle>
+<path d="M357.5 342V330.553" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="357.5" cy="330.553" r="4" fill="#387bb6"><title>Test 7 · 8,42%</title></circle>
+<path d="M374.0 342V330.118" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="374.0" cy="330.118" r="4" fill="#387bb6"><title>Test 37 · 8,74%</title></circle>
+<path d="M390.5 342V329.887" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="390.5" cy="329.887" r="4" fill="#387bb6"><title>Test 46 · 8,91%</title></circle>
+<path d="M407.0 342V327.525" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="407.0" cy="327.525" r="4" fill="#387bb6"><title>Test 18 · 10,64%</title></circle>
+<path d="M423.5 342V325.699" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="423.5" cy="325.699" r="4" fill="#387bb6"><title>Test 23 · 11,99%</title></circle>
+<path d="M440.0 342V325.52" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="440.0" cy="325.52" r="4" fill="#387bb6"><title>Test 16 · 12,12%</title></circle>
+<path d="M456.5 342V324.701" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="456.5" cy="324.701" r="4" fill="#387bb6"><title>Test 29 · 12,72%</title></circle>
+<path d="M473.0 342V324.272" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="473.0" cy="324.272" r="4" fill="#387bb6"><title>Test 28 · 13,03%</title></circle>
+<path d="M489.5 342V324.201" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="489.5" cy="324.201" r="4" fill="#387bb6"><title>Test 48 · 13,09%</title></circle>
+<path d="M506.0 342V323.893" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="506.0" cy="323.893" r="4" fill="#387bb6"><title>Test 42 · 13,31%</title></circle>
+<path d="M522.5 342V323.683" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="522.5" cy="323.683" r="4" fill="#387bb6"><title>Test 17 · 13,47%</title></circle>
+<path d="M539.0 342V321.877" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="539.0" cy="321.877" r="4" fill="#387bb6"><title>Test 32 · 14,80%</title></circle>
+<path d="M555.5 342V316.065" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="555.5" cy="316.065" r="4" fill="#387bb6"><title>Test 24 · 19,07%</title></circle>
+<path d="M572.0 342V315.789" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="572.0" cy="315.789" r="4" fill="#387bb6"><title>Test 41 · 19,27%</title></circle>
+<path d="M588.5 342V315.156" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="588.5" cy="315.156" r="4" fill="#387bb6"><title>Test 15 · 19,74%</title></circle>
+<path d="M605.0 342V312.567" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="605.0" cy="312.567" r="4" fill="#387bb6"><title>Test 39 · 21,64%</title></circle>
+<path d="M621.5 342V310.154" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="621.5" cy="310.154" r="4" fill="#387bb6"><title>Test 10 · 23,42%</title></circle>
+<path d="M638.0 342V307.352" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="638.0" cy="307.352" r="4" fill="#387bb6"><title>Test 30 · 25,48%</title></circle>
+<path d="M654.5 342V306.316" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="654.5" cy="306.316" r="4" fill="#387bb6"><title>Test 21 · 26,24%</title></circle>
+<path d="M671.0 342V298.924" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="671.0" cy="298.924" r="4" fill="#387bb6"><title>Test 34 · 31,67%</title></circle>
+<path d="M687.5 342V291.317" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="687.5" cy="291.317" r="4" fill="#387bb6"><title>Test 9 · 37,27%</title></circle>
+<path d="M704.0 342V291.052" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="704.0" cy="291.052" r="4" fill="#387bb6"><title>Test 13 · 37,46%</title></circle>
+<path d="M720.5 342V290.539" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="720.5" cy="290.539" r="4" fill="#387bb6"><title>Test 6 · 37,84%</title></circle>
+<path d="M737.0 342V289.194" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="737.0" cy="289.194" r="4" fill="#387bb6"><title>Test 12 · 38,83%</title></circle>
+<path d="M753.5 342V288.621" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="753.5" cy="288.621" r="4" fill="#387bb6"><title>Test 25 · 39,25%</title></circle>
+<path d="M770.0 342V287.451" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="770.0" cy="287.451" r="4" fill="#387bb6"><title>Test 20 · 40,11%</title></circle>
+<path d="M786.5 342V287.404" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="786.5" cy="287.404" r="4" fill="#387bb6"><title>Test 4 · 40,14%</title></circle>
+<path d="M803.0 342V280.19" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="803.0" cy="280.19" r="4" fill="#387bb6"><title>Test 26 · 45,45%</title></circle>
+<path d="M819.5 342V279.794" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="819.5" cy="279.794" r="4" fill="#387bb6"><title>Test 31 · 45,74%</title></circle>
+<path d="M836.0 342V278.631" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="836.0" cy="278.631" r="4" fill="#387bb6"><title>Test 27 · 46,59%</title></circle>
+<path d="M852.5 342V271.57" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="852.5" cy="271.57" r="4" fill="#387bb6"><title>Test 50 · 51,79%</title></circle>
+<path d="M869.0 342V213.95" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="869.0" cy="213.95" r="4" fill="#387bb6"><title>Test 38 · 94,15%</title></circle>
+<path d="M885.5 342V192.552" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="885.5" cy="192.552" r="4" fill="#387bb6"><title>Test 5 · 109,89%</title></circle>
+<path d="M902.0 342V122.68" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="902.0" cy="122.68" r="4" fill="#387bb6"><title>Test 44 · 161,26%</title></circle>
+<path d="M918.5 342V121.948" stroke="#94b7d6" stroke-width="2.5"/>
+<circle cx="918.5" cy="121.948" r="6" fill="#13549a"><title>Test 33 · 161,80%</title></circle>
+<path d="M92 323.788H936" stroke="#172634" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="109" y="307.79" text-anchor="start" font-size="20" font-weight="700" fill="#172634">Mediana 13,39%</text>
+<path d="M883 106H918.5V114.948" stroke="#13549a" stroke-width="1.6" fill="none"/>
+<text x="873" y="113" text-anchor="end" font-size="20" font-weight="700" fill="#13549a">Test 33  ·  161,80%</text>
+<path d="M110 349.732V368" stroke="#13549a" stroke-width="1.6"/>
+<text x="110" y="393" text-anchor="middle" font-size="20" font-weight="700" fill="#13549a">Test 11  ·  0,20%</text>
+<text x="936" y="393" text-anchor="end" font-size="19" font-weight="400" fill="#506374">Test ordinati per scarto crescente</text>
+</g>
+</svg>
