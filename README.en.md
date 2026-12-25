@@ -1,6 +1,6 @@
 # Motor insurance · When forecast errors cancel out
 
-[Italiano](README.md) · **English** · [Dashboard EN](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) · [Dashboard IT](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html) · [Methods and code](TECHNICAL.md)
+[Project home](README.md) · [Italiano](README.it.md) · [Dashboard](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) · [One-page overview (PDF)](docs/project-page.pdf)
 
 For a French motor liability portfolio, Gradient Boosting overestimated total claims costs by just **0.20%**. Yet across 12 groups defined by driver age and bonus–malus class, absolute errors added up to **31.7%** of recorded claims costs. If the mix of drivers changes at renewal, the net error can change sign even when each group’s error per policy-year stays the same.
 

@@ -1,38 +1,58 @@
-# RC auto · Quando gli errori si compensano
+# Motor Insurance Pricing and Portfolio Risk
 
-**Italiano** · [English](README.en.md) · [Dashboard IT](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html) · [Dashboard EN](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) · [Metodo e codice](TECHNICAL.md)
+**Python · Actuarial modelling · Motor insurance · Portfolio risk**
 
-Su un portafoglio francese di RC auto, il Gradient Boosting ha sovrastimato il costo totale dei sinistri dello **0,20%**. Dividendo le polizze in 12 gruppi per età e bonus–malus, la somma degli scarti assoluti raggiunge però il **31,7%** del costo registrato. Le sovrastime hanno compensato quasi interamente le sottostime.
+An insurer can forecast total claims costs almost exactly while overestimating costs for some drivers and underestimating them for others. If different groups renew at different rates, those errors may no longer cancel out. I studied how much the mix of policyholders matters for a French motor liability portfolio.
 
-Ho scelto questo esempio **a posteriori**. Nelle 50 ripartizioni delle stesse 544.206 polizze di freMTPL2, il test 11 è quello in cui il Gradient Boosting con calibrazione globale ha ottenuto il più piccolo scarto percentuale in valore assoluto. La mediana è del **13,39%**. Se cambia la composizione del portafoglio al rinnovo, il saldo può cambiare segno.
+## Reports and dashboards
 
-[![Nel test 11 i dieci gruppi in sovrastima totalizzano 1.575.266 € e i due in sottostima 1.555.793 €. Rimane una sovrastima di 19.473 €. Apri il portafoglio.](assets/preview-it.svg)](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html)
+| Resource | English | Italiano |
+| --- | --- | --- |
+| Dashboard | [Open dashboard](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) | [Apri la dashboard](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html) |
+| Analysis | [Read the study](README.en.md) | [Leggi lo studio](README.it.md) |
+| PDF | [One-page overview](docs/project-page.pdf) | [Scheda di sintesi · 1 pagina](docs/project-page.it.pdf) |
 
-*Le due barre confrontano sulla stessa scala i totali delle sovrastime e delle sottostime. Per esplorare i dati offline, estrai la cartella e apri una delle due dashboard nel browser.*
+## At a glance
 
-## Conviene sostituire il Gradient Boosting?
+| Study design | Details |
+| --- | --- |
+| Portfolio | 544,206 French motor liability policies from freMTPL2 |
+| Evaluation | 50 overlapping test sets drawn from the same portfolio |
+| Groups | 12 combinations of driver age and bonus–malus class |
+| Renewal scenario | Each group’s exposure can change by up to 10% while total policy-years remain fixed |
 
-Per questo portafoglio manterrei il **Gradient Boosting come riferimento**. Ho confrontato i modelli di frequenza usando la stessa stima del costo medio per sinistro e lo stesso metodo di calibrazione globale. CatBoost e l’Explainable Boosting Machine (EBM) riducono la devianza media di Tweedie rispetto alla regressione di Poisson con spline lineari. Il confronto con il Gradient Boosting è meno netto.
+## Key results
 
-L’EBM riduce la devianza per polizza rispetto al Gradient Boosting in **41 test su 50**. Solo in **13 dei 41** diminuiscono anche lo scarto complessivo in valore assoluto e la somma degli scarti assoluti dei gruppi. La riduzione media della devianza è dello 0,43%. L’intervallo di confidenza al 95%, corretto per la sovrapposizione dei campioni, va da −0,22% a +1,08%. I conteggi descrivono queste ripartizioni. Non stimano la probabilità di successo su un nuovo portafoglio.
+**In Test 11, the total forecast exceeded recorded claims costs by just 0.20%.** Overestimates of €1,575,266 almost cancelled out underestimates of €1,555,793. Across the 12 groups, absolute errors added up to 31.7% of recorded costs.
 
-## Quanto conta sapere chi rinnova?
+I chose Test 11 after reviewing all 50 results because it had the smallest absolute percentage error for globally calibrated Gradient Boosting. The median was **13.39%**.
 
-Una compagnia può conoscere il totale degli anni-polizza al rinnovo prima di disporre del dettaglio per età. Nella vista **Rinnovi**, l’esposizione di ciascun gruppo può aumentare o diminuire fino al 10%, mantenendo fissi il totale degli anni-polizza e lo scarto per anno-polizza in ogni gruppo. I limiti indicano quali saldi sono compatibili con queste ipotesi.
+[![In Test 11 the difference between total overestimates and underestimates is €19,473.](assets/preview-en.svg)](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html)
 
-Con il Gradient Boosting calibrato, il solo totale basta a determinare il segno del saldo in 46 test su 50. Il dettaglio per età risolve tre dei quattro casi incerti. Nel [test 1](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html#renewals-test=1), una volta nota l’esposizione per età, rimane possibile soltanto una sottostima. Nel [test 11](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html#renewals-test=11) il saldo può ancora variare da **−131.927 € a +170.873 €**.
+**At renewal, even the direction of the error can change.** In [Test 11](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html#renewals-test=11), the same errors per policy-year were compatible with outcomes ranging from a €131,927 underestimate to a €170,873 overestimate, even with exposure by age band held fixed.
 
-Questi scarti non misurano perdite o risparmi. Prima di correggere la tariffa verificherei se persistono su più annualità a pari maturazione dei sinistri. Per stimare il beneficio di un cambio di modello occorrerebbe confrontare il margine medio sull’insieme delle offerte, comprese quelle rifiutate dagli assicurati, tenendo conto di premi, sinistri, spese e riassicurazione.
+## Methodology
 
-## Verificare i risultati
+I compared four claim frequency models using a common estimate of average claim severity. I evaluated prediction errors for individual policies, for groups of drivers and for the portfolio as a whole.
 
-Dalla radice del progetto, con Python 3.10 o successivo e senza installare librerie aggiuntive, il primo comando ricalcola i confronti fra modelli, la mediana e il numero di test in cui si può determinare il segno del saldo. Il secondo verifica le due figure a partire dai [totali del test 11](data/examples.csv).
+The Explainable Boosting Machine reduced policy-level deviance relative to Gradient Boosting in 41 of 50 tests. In only 13 of those 41 did both portfolio measures improve. Before changing tariffs, I would check whether the same groups show persistent errors over several policy years.
+
+## Reproduce the results
+
+Python 3.10 or later is sufficient to check the published aggregates, figures and dashboard bundles.
 
 ```sh
 python -m src.mtpl
 python tools/figure.py --check
+python tools/bundle.py check
 ```
 
-La [guida tecnica in inglese](TECHNICAL.md) distingue la verifica degli aggregati dalla stima dei modelli sui dati individuali. I riepiloghi riguardano il portafoglio francese. Per tutelare i gruppi in cui il costo dipende da pochissimi assicurati, i dati pubblicati si fermano al livello del portafoglio. La guida specifica quali risultati si possono verificare con questi dati.
+The public files contain aggregate results. The [technical guide](TECHNICAL.md) explains how to fit models with a separate copy of the policy records.
 
-**Salvatore Megna** · [Fonti, contributi e software di terzi](NOTICE.md)
+## Repository contents
+
+- [Aggregate data](data/), [model fitting](src/fitting/) and [statistical checks](src/mtpl/)
+- [One-page overview in LaTeX](docs/project-page.tex) and [Italian version](docs/project-page.it.tex)
+- [Data sources and acknowledgements](NOTICE.md)
+
+For offline use, extract the repository and open `docs/en/index.html` or `docs/it/index.html`.

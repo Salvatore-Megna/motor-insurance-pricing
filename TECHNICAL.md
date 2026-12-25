@@ -1,6 +1,6 @@
 # Reproducing the motor insurance analysis
 
-[Italian overview](README.md) · [English overview](README.en.md) · [Dashboard EN](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) · [Dashboard IT](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html) · [Sources and notices](NOTICE.md)
+[Italian overview](README.it.md) · [English overview](README.en.md) · [Dashboard EN](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/en/index.html) · [Dashboard IT](https://salvatore-megna.github.io/Salvatore-Megna/Insurance/it/index.html) · [Sources and notices](NOTICE.md)
 
 A model can improve its predictions at policy level while increasing the error in the total cost of claims. Even a small net error can conceal large discrepancies across groups. This guide separates what can be checked from the published summaries from what requires the original policy and claim records.
 

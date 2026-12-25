@@ -327,6 +327,16 @@ output{display:block;color:var(--blue);font-size:22px;font-weight:600}.actionrow
 @media(max-width:700px){.filterList{display:grid;grid-template-columns:1fr 1fr;gap:7px}.filterList .pick{display:grid;grid-template-columns:56px 1fr;gap:5px;align-items:center}.filterList .pick span{text-align:left;font-size:13px}}
 .hero h1{text-wrap:balance}.hero .kicker{line-height:1.28}
 @media(min-width:701px) and (max-width:980px){.hero h1{font-size:clamp(29px,3.8vw,36px)}}
+
+#study-notes{border-top:1px solid var(--line);margin-top:12px}
+#study-notes summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:17px 4px;color:var(--blue);font-size:19px;font-weight:600;line-height:1.28}
+#study-notes summary::-webkit-details-marker{display:none}
+#study-notes summary::after{content:"";flex:none;width:9px;height:9px;margin:0 6px 5px 0;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
+#study-notes[open] summary::after{transform:rotate(225deg);margin:5px 6px 0 0}
+#study-notes .reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(36px,5vw,86px);padding:8px 4px 26px}
+#study-notes h2{font-size:21px;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
+#study-notes p{max-width:70ch;line-height:1.48}
+@media (max-width:850px){#study-notes .reading{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -533,6 +543,15 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  </div>
 </section>
 <div id="centro" tabindex="-1"><section id="scarti"></section><section id="rinnovi" hidden></section><section id="modelli" hidden></section></div></main>
+<div class="wrap">
+<details id="study-notes">
+ <summary>Note sullo studio</summary>
+ <div class="reading">
+  <div><h2>Perché il totale può trarre in inganno?</h2><p>Per stabilire le tariffe RC auto, una compagnia stima quanto costeranno i sinistri degli assicurati. Se sovrastima il costo per alcuni gruppi e lo sottostima per altri, i due errori possono compensarsi. Al rinnovo, però, la proporzione tra i gruppi può cambiare.</p><p>Nel test 11 le sovrastime e le sottostime superano entrambe 1,5 milioni di euro. La differenza è di soli 19.473 €, lo 0,20% del costo registrato. Ho scelto questo esempio a posteriori perché, con il Gradient Boosting a calibrazione globale, è il caso in cui lo scarto percentuale in valore assoluto è più piccolo. La mediana nei 50 test è del 13,39%.</p></div>
+  <div><h2>Come ho valutato il rischio al rinnovo</h2><p>Ho confrontato le stime con i costi registrati per 544.206 polizze francesi dell’archivio freMTPL2. Ho ripetuto il confronto su 50 campioni di test parzialmente sovrapposti, suddividendo le polizze in 12 gruppi per età del conducente e classe di bonus-malus.</p><p>Ho poi simulato il rinnovo del portafoglio, aumentando o riducendo fino al 10% gli anni di copertura di ciascun gruppo. Ho mantenuto costanti il totale degli anni assicurati e l’errore per anno di copertura di ogni gruppo. Gli estremi indicano quali scarti sono possibili in queste condizioni. Per stimare l’effetto sul profitto servirebbero anche i premi, le spese e le decisioni di rinnovo dei clienti.</p></div>
+ </div>
+</details>
+</div>
 <footer class="wrap"><span><strong>Salvatore Megna</strong> · freMTPL2 · CASdatasets 1.2-1</span></footer>
 </div>
 <dialog id="dialog" aria-labelledby="modalTitle">
