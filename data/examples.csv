@@ -1,0 +1,4 @@
+test,net_eur,over_groups,under_groups,over_eur,under_eur,absolute_sum_pct,total_min,total_max,age_min,age_max
+1,-70995,,,,,,-164755,22765,-80112,-61879
+11,19473,10,2,1575266,-1555793,31.7,-171738,210684,-131927,170873
+33,14050204,12,0,14050204,0,161.8,,,,
