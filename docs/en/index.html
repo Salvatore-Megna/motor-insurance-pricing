@@ -329,14 +329,20 @@ output{display:block;color:var(--blue);font-size:22px;font-weight:600}.actionrow
 @media(min-width:701px) and (max-width:980px){.hero h1{font-size:clamp(29px,3.8vw,36px)}}
 
 #study-notes{border-top:1px solid var(--line);margin-top:12px}
-#study-notes summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:17px 4px;color:var(--blue);font-size:19px;font-weight:600;line-height:1.28}
+#study-notes summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:15px 3px;color:var(--blue);font-size:clamp(20px,1.7vw,23px);font-weight:600;letter-spacing:-.02em;line-height:1.25}
 #study-notes summary::-webkit-details-marker{display:none}
-#study-notes summary::after{content:"";flex:none;width:9px;height:9px;margin:0 6px 5px 0;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
-#study-notes[open] summary::after{transform:rotate(225deg);margin:5px 6px 0 0}
-#study-notes .reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(36px,5vw,86px);padding:8px 4px 26px}
-#study-notes h2{font-size:21px;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
-#study-notes p{max-width:70ch;line-height:1.48}
-@media (max-width:850px){#study-notes .reading{grid-template-columns:1fr}}
+#study-notes summary::after{content:"";flex:none;width:16px;height:16px;margin-right:4px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat}
+#study-notes[open] summary::after{background-size:100% 2px,0 0}
+#study-notes .reading{padding:0 3px 22px}
+#study-notes .purpose{font-size:clamp(18px,1.4vw,20px);color:var(--ink);max-width:96ch;margin:0 0 20px;line-height:1.38}
+#study-notes .method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(24px,3vw,54px)}
+#study-notes h2{color:var(--deep);font-size:20px;line-height:1.2;letter-spacing:-.02em;margin-bottom:7px}
+#study-notes p{line-height:1.45}
+#study-notes .limits{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+#study-notes .limits p{font-size:16px;color:var(--mid)}
+#study-notes .limits p+p{margin-top:7px}
+#study-notes .limits strong{color:var(--deep);margin-right:.25em}
+@media (max-width:960px){#study-notes .method{grid-template-columns:1fr}#study-notes .reading{max-width:78ch}#study-notes .purpose{margin-bottom:17px}}
 </style>
 </head>
 <body>
@@ -545,10 +551,18 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <div id="centro" tabindex="-1"><section id="scarti"></section><section id="rinnovi" hidden></section><section id="modelli" hidden></section></div></main>
 <div class="wrap">
 <details id="study-notes">
- <summary>Study notes</summary>
+ <summary>Methods, limitations and sources</summary>
  <div class="reading">
-  <div><h2>Why can the total be misleading?</h2><p>To set motor insurance premiums, an insurer estimates how much it will pay in claims. If it overestimates costs for some groups and underestimates them for others, the errors can cancel out. At renewal, the mix of drivers can change.</p><p>In Test 11, overestimates and underestimates each exceed €1.5 million. The difference is just €19,473, or 0.20% of recorded claims costs. I chose this example after reviewing the results because it had the smallest absolute percentage error for globally calibrated Gradient Boosting. The median across the 50 tests was 13.39%.</p></div>
-  <div><h2>How I assessed risk at renewal</h2><p>I compared forecasts with recorded claims costs using 544,206 French policies from the freMTPL2 dataset. In each of the 50 overlapping splits, I divided the test policies into 12 groups by driver age and bonus–malus class.</p><p>In the renewal simulation, I allowed each group’s exposure to vary by up to 10% while holding total policy-years and each group’s error per policy-year constant. The bounds show which errors are possible under those assumptions. Estimating the impact on profit would also require data on premiums, expenses and customers’ renewal decisions.</p></div>
+  <p class="purpose" id="methods">I compared four models to see whether more accurate predictions for individual policies also reduced the error in total claims costs.</p>
+  <div class="method">
+   <section><h2>Estimating costs per policy</h2><p>I multiplied each model’s prediction of annual claim frequency by the average cost per claim. I then calibrated the estimates on a separate sample.</p></section>
+   <section><h2>Evaluating the portfolio</h2><p>In 50 tests, I compared the absolute portfolio error with the sum of absolute errors across 12 groups by driver age and bonus–malus class. The difference measures how much overestimates and underestimates offset each other.</p></section>
+   <section><h2>Simulating renewals</h2><p>I simulated different portfolio mixes by varying each group’s exposure by up to 10% in either direction. Total policy-years and each group’s error per policy-year remained fixed.</p></section>
+  </div>
+  <div class="limits">
+   <p><strong>Limitations</strong> The test sets overlap. I selected Test 11 after reviewing the results to illustrate how errors can almost cancel out. The renewal scenarios show possible errors without assigning probabilities to them.</p>
+   <p><strong>Sources</strong> 544,206 French motor liability policies and their claims, from freMTPL2freq and freMTPL2sev in CASdatasets 1.2-1.</p>
+  </div>
  </div>
 </details>
 </div>
